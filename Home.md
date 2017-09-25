@@ -1,4 +1,5 @@
-# Welcome to the blockathon 2017 wiki van team creativiteit!
+# Blockathon 2017 wiki 
+Van team Ministerie van Creativiteit, united experts!
 
 ## Het programma
 VenJ Blockathon 2017 ‘in beslag door blockchain’
