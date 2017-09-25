@@ -21,7 +21,7 @@ Teams kunnen zich vanaf 1 september aanmelden. Aan het deelnemen van deze Blocka
 Locatie en tijden
 Vanaf vrijdag 22 september 8.00 uur is het mogelijk om je als deelnemer te installeren. De VenJ Blockathon 2017 wordt die vrijdag om 09.00 uur officieel geopend door minister Blok. Zaterdagmiddag 23 september rond 16.45 maakt de juryvoorzitter bekend welke blockchain het meest tegemoet komt aan de eisen en verwachtingen van de jury. En dit alles gebeurt in de Fokker Terminal aan de Binckhorstlaan 249 in Den Haag.
 
-Onze [oplossing], een next level intelligent contract.
+Onze [[oplossing]], een next level intelligent contract.
 
 ## Wat de andere teams deden, gebruikten
 * [Kryha Tech BigChainDB](https://github.com/bigchaindb)
