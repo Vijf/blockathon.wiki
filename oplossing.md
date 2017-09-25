@@ -1,6 +1,8 @@
 ## Onze oplossing van het Ministerie van Creativiteit
 De applicatie Confisque presenteert zich als mobiele app aan de gebruiker. Een Tweetal blockchains vormen de basis: voor registratie van objecten en eentje voor attributen. De attributen (feiten) vormen invoer voor een expert systeem dat als blockhainbutler de gebruikers (iedereen in verschillende rollen, ook de burger) bedient met informatie over het proces en noodzakelijke acties. De uitkomsten van het systeem zijn op zich weer als attributen in de chain op te nemen. Om de privacy van betrokkenen te beschermen is het gebruik van polymorfe pseudoniemen voorzien.
 
+Voor meer informatie neem contact op met [Montelbaan](www.montelbaan.nl) of 1 van de andere teamleden.
+
 ## Omschrijving
 Dit project is een basis implementatie van een blockchain. We hebben naar verschillende implementaties gekeken. Het expert systeem is gebaseerd op een inferentie engine met backwardchaining.
 
