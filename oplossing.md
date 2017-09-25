@@ -2,12 +2,10 @@
 De applicatie Confisque presenteert zich als mobiele app aan de gebruiker. Een Tweetal blockchains vormen de basis: voor registratie van objecten en eentje voor attributen. De attributen (feiten) vormen invoer voor een expert systeem dat als blockhainbutler de gebruikers (iedereen in verschillende rollen, ook de burger) bedient met informatie over het proces en noodzakelijke acties. De uitkomsten van het systeem zijn op zich weer als attributen in de chain op te nemen. Om de privacy van betrokkenen te beschermen is het gebruik van polymorfe pseudoniemen voorzien.
 
 ## Omschrijving
-Dit project is een basis implementatie van een blockchain oplossing. 
+Dit project is een basis implementatie van een blockchain. We hebben naar verschillende implementaties gekeken. Het expert systeem is gebaseerd op een inferentie engine met backwardchaining.
 
 ## Werking
 Het basis principe van de blockchain is dat een volgend bericht een onderdeel van het laatst opgenomen bericht op zich neemt. Hierdoor kan je, door het volgen van deze onderdelen in een bericht de hele chain teruglopen tot het originele bericht. Dit originele bericht het ook wel het genesis bericht. Op het moment is er veel te doen om blockchains, vanwege het gebruik van blockchain in cryptocurrencies. 
-
-In dit project tracht Montelbaan een blockchain implementatie te doen. De blockchain is slechts een onderdeel van cryptocurrencies maar sommige technieken nemen we over.
 
 ### Block structuur
 Een bericht kan vertaald worden naar een 'block' met gegevens. Deze implementatie gebruikt voor de block met gegevens een index, timestamp, data, hash en previous hash.
