@@ -24,7 +24,7 @@ Vanaf vrijdag 22 september 8.00 uur is het mogelijk om je als deelnemer te insta
 Onze [[oplossing]], een next level intelligent contract.
 
 ## Wat de andere teams deden, gebruikten
-* [Kryha Tech BigChainDB](https://github.com/bigchaindb)
+* [Kryha Tech BigChainDB](https://github.com/bigchaindb) [Kryha site](http://kryha.io/)
 * [Het project van Cap Gemini](https://github.com/bartroozendaal/CapgeminiBlockathon)
 
 De Winnaars
